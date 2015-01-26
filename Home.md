@@ -1,1 +1,1 @@
-Welcome to the nickswiki wiki!
+**Welcome to the nickswiki wiki!**
